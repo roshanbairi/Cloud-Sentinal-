@@ -1,14 +1,11 @@
 import { useState, useEffect } from "react";
 import ServerTable from "./components/ServerTable";
 import {
-  fetchMetrics,
-  fetchServers,
+  
   addServer,
   deleteServer,
 } from "./services/api";
 
-import ServerTable from "./components/ServerTable";
-import { useState, useEffect } from "react";
 
 import Sidebar from "./components/Sidebar";
 import Header from "./components/Header";
@@ -18,10 +15,6 @@ import { fetchMetrics, fetchServers } from "./services/api";
 import "./App.css";
 
 function App() {
-  const [metrics, setMetrics] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
-  const [servers, setServers] = useState([]);
 
 const [metrics, setMetrics] = useState([]);
 const [servers, setServers] = useState([]);
